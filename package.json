@@ -28,7 +28,7 @@
 	"devDependencies": {
 		"@changesets/changelog-github": "^2.0.1",
 		"@types/node": "^24.19.5",
-		"tsdown": "^0.23.10",
+		"tsdown": "^0.23.13",
 		"typescript": "^7.0.2",
 		"vitest": "^5.1.2"
 	}
